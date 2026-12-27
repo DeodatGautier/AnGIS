@@ -6,8 +6,8 @@ AnGIS helps field teams study mosquito ecology and population genetics. Record s
 
 | Platform | Install | Release notes | Verify |
 | --- | --- | --- | --- |
-| Windows 10 or 11, x64 | [AnGIS 0.5.4 installer](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.4/AnGIS-Setup-0.5.4-x64.exe) | [Windows 0.5.4](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.4) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.4/AnGIS-Setup-0.5.4-x64.exe.sha256) |
-| Android 8.0 or later with an up-to-date WebView | [AnGIS Mobile 0.2.10 APK](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.10/AnGIS-Mobile-0.2.10.apk) | [Android 0.2.10](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.10) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.10/AnGIS-Mobile-0.2.10.apk.sha256) |
+| Windows 10 or 11, x64 | [AnGIS 0.5.5 installer](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.5/AnGIS-Setup-0.5.5-x64.exe) | [Windows 0.5.5](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.5) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.5/AnGIS-Setup-0.5.5-x64.exe.sha256) |
+| Android 8.0 or later with an up-to-date WebView | [AnGIS Mobile 0.2.13 APK](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.13/AnGIS-Mobile-0.2.13.apk) | [Android 0.2.13](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.13) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.13/AnGIS-Mobile-0.2.13.apk.sha256) |
 
 [All releases](https://github.com/DeodatGautier/AnGIS/releases) · [Report a problem](https://github.com/DeodatGautier/AnGIS/issues)
 
@@ -22,17 +22,17 @@ This repository distributes the applications and their documentation. The applic
 To verify a download in PowerShell, run the matching command in your downloads folder. Compare the entire result with the first value in the matching `.sha256` file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\AnGIS-Setup-0.5.4-x64.exe
-Get-FileHash -Algorithm SHA256 .\AnGIS-Mobile-0.2.10.apk
+Get-FileHash -Algorithm SHA256 .\AnGIS-Setup-0.5.5-x64.exe
+Get-FileHash -Algorithm SHA256 .\AnGIS-Mobile-0.2.13.apk
 ```
 
 ## From fieldwork to analysis
 
 1. **Record a sample.** Enter the sample name, region, latitude, longitude and date. The expedition name is optional. On Android you can take a GPS reading or long-press the map. Forms, filters and statistics work offline.
 2. **Add observations and individuals.** Leave unknown measurements blank. Enter `0` for a measured zero. The manual total is independent of the number of individual records. Record larval instars and pupae separately.
-3. **Explore the map.** Both versions offer seven online base maps, the World Ecosystems overlay and markers coloured by species, year or biotope. Terrain uses OpenTopoMap. Check your connection if the map appears blank.
-4. **Compare climate and field observations.** Windows includes ten local climate layers covering five measures in two colour ranges. Select a layer and check the period in its legend. The Android APK omits these rasters. Online maps and environmental lookups require internet access.
-5. **Analyse genotypes.** Filter samples by environmental conditions, species or genotype. Compare frequencies by chromosome arm and species, check the expected counts for χ² tests, then export tables in CSV or XLSX.
+3. **Explore the map.** Both versions offer seven online base maps, the World Ecosystems overlay and markers coloured by species, year or biotope. Terrain uses OpenTopoMap. After a network interruption, visible map tiles reload when the connection returns. Above zoom 17, Terrain enlarges the available tiles.
+4. **Compare climate and field observations.** Windows includes ten local climate layers covering five measures in two colour ranges. Select a layer and check the period in its legend. The local server starts automatically. The Android APK omits these rasters. Online maps and environmental lookups require internet access.
+5. **Analyse genotypes.** Filter samples by environmental conditions, species or genotype. Species and genotype filters apply to the same individual. Compare frequencies by chromosome arm and species, check the expected counts for χ² tests, then export tables in CSV or XLSX.
 
 ## Exchange data without losing links
 
@@ -43,9 +43,9 @@ sample_name,latitude,longitude,date,region
 001,55.75,37.62,2025-07-14,Demo
 ```
 
-- Store names such as `001` as text in Excel. Keep the sample name, coordinates and collection date consistent across both sheets. Use a calendar date in `YYYY-MM-DD` format for new files.
+- Store names such as `001` as text in Excel. AnGIS matches a sample by name, calendar day and coordinates rounded to six decimal places. It ignores case and outer spaces in names. A saved timestamp such as `2025-07-14T00:15:00+05:00` matches `2025-07-14` without a time zone conversion.
 - For each individual, include `species`, `sex` (`M` or `F`) and the parent fields `site_sample_name`, `site_date`, `site_latitude` and `site_longitude`. Preserve the individual’s `display_id` within its sample.
-- Check the preview and try a copy first. Check the number of matching samples before enabling overwrite. Keep a full backup so you can restore any fields omitted from the workbook.
+- Check the preview and try a copy first. Matches are skipped by default. When overwriting, an omitted column keeps the stored value. A blank cell in a supplied optional column can clear it. Existing individuals omitted from the workbook and linked photographs remain attached.
 - Keep the Android ZIP as a separate backup of the database, GPS information, environmental data and available photos. The desktop importer reads tables. It cannot restore a mobile ZIP.
 
 ## Support and credits
