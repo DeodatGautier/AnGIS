@@ -6,8 +6,8 @@ AnGIS helps field teams study mosquito ecology and population genetics. Record s
 
 | Platform | Install | Release notes | Verify |
 | --- | --- | --- | --- |
-| Windows 10 or 11, x64 | [AnGIS 0.5.4 installer](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.4/AnGIS-Setup-0.5.4-x64.exe) | [Windows 0.5.4](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.4) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.4/AnGIS-Setup-0.5.4-x64.exe.sha256) |
-| Android 8.0 or later with an up-to-date WebView | [AnGIS Mobile 0.2.10 APK](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.10/AnGIS-Mobile-0.2.10.apk) | [Android 0.2.10](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.10) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.10/AnGIS-Mobile-0.2.10.apk.sha256) |
+| Windows 10 or 11, x64 | [AnGIS 0.5.5 installer](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.5/AnGIS-Setup-0.5.5-x64.exe) | [Windows 0.5.5](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.5) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.5/AnGIS-Setup-0.5.5-x64.exe.sha256) |
+| Android 8.0 or later with an up-to-date WebView | [AnGIS Mobile 0.2.13 APK](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.13/AnGIS-Mobile-0.2.13.apk) | [Android 0.2.13](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.13) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.13/AnGIS-Mobile-0.2.13.apk.sha256) |
 
 [All releases](https://github.com/DeodatGautier/AnGIS/releases) · [Report a problem](https://github.com/DeodatGautier/AnGIS/issues)
 
@@ -22,8 +22,8 @@ This repository distributes the applications and their documentation. The applic
 To verify a download in PowerShell, run the matching command in your downloads folder. Compare the entire result with the first value in the matching `.sha256` file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\AnGIS-Setup-0.5.4-x64.exe
-Get-FileHash -Algorithm SHA256 .\AnGIS-Mobile-0.2.10.apk
+Get-FileHash -Algorithm SHA256 .\AnGIS-Setup-0.5.5-x64.exe
+Get-FileHash -Algorithm SHA256 .\AnGIS-Mobile-0.2.13.apk
 ```
 
 ## From fieldwork to analysis
