@@ -6,8 +6,8 @@ AnGIS helps field teams study mosquito ecology and population genetics. Record s
 
 | Platform | Install | Release notes | Verify |
 | --- | --- | --- | --- |
-| Windows 10 or 11, x64 | [AnGIS 0.5.8 installer](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.8/AnGIS-Setup-0.5.8-x64.exe) | [Windows 0.5.8](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.8) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.8/AnGIS-Setup-0.5.8-x64.exe.sha256) |
-| Android 8.0 or later with an up-to-date WebView | [AnGIS Mobile 0.2.17 APK](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.17/AnGIS-Mobile-0.2.17.apk) | [Android 0.2.17](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.17) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.17/AnGIS-Mobile-0.2.17.apk.sha256) |
+| Windows 10 or 11, x64 | [AnGIS 0.5.9 installer](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.9/AnGIS-Setup-0.5.9-x64.exe) | [Windows 0.5.9](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.9) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/v0.5.9/AnGIS-Setup-0.5.9-x64.exe.sha256) |
+| Android 8.0 or later with an up-to-date WebView | [AnGIS Mobile 0.2.18 APK](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.18/AnGIS-Mobile-0.2.18.apk) | [Android 0.2.18](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.18) | [SHA-256](https://github.com/DeodatGautier/AnGIS/releases/download/mobile-v0.2.18/AnGIS-Mobile-0.2.18.apk.sha256) |
 
 [All releases](https://github.com/DeodatGautier/AnGIS/releases) · [Report a problem](https://github.com/DeodatGautier/AnGIS/issues)
 
@@ -15,10 +15,10 @@ This repository distributes the applications and their documentation. The applic
 
 ## What changed
 
-Both apps now stop an older edit from overwriting a sample that changed elsewhere. Copy the edits you want to keep before reopening the sample. Frequency reports distinguish samples with the same name, and a precipitation total requires a complete series of daily values. MapTiler Hybrid shows tiles as soon as they are ready and reuses them when you return to the layer.
+When sample markers overlap, choose a sample from the list and check its name, date and location before editing. Both apps show low expected counts beside the χ² p-value and explain how to get results when an analysis has too little data.
 
-- [Windows changes since 0.5.5](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.8) cover visible check marks, safer cancellation of imports and exports, and recovery of the local climate server.
-- [Android changes since 0.2.13](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.17) cover draft recovery, saving the first photos, rapid screen changes and system Back on Android 17.
+- [Windows changes since 0.5.8](https://github.com/DeodatGautier/AnGIS/releases/tag/v0.5.9) include a resizable sidebar, easier keyboard navigation through the sample form and a full preview of the selected individual.
+- [Android changes since 0.2.17](https://github.com/DeodatGautier/AnGIS/releases/tag/mobile-v0.2.18) keep the active field and form buttons within reach when the keyboard opens, identify the individual before deletion and offer compact results on small screens.
 
 ## Install or update
 
@@ -29,8 +29,8 @@ Both apps now stop an older edit from overwriting a sample that changed elsewher
 To verify a download in PowerShell, run the matching command in your downloads folder. Compare the entire result with the first value in the matching `.sha256` file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\AnGIS-Setup-0.5.8-x64.exe
-Get-FileHash -Algorithm SHA256 .\AnGIS-Mobile-0.2.17.apk
+Get-FileHash -Algorithm SHA256 .\AnGIS-Setup-0.5.9-x64.exe
+Get-FileHash -Algorithm SHA256 .\AnGIS-Mobile-0.2.18.apk
 ```
 
 ## From fieldwork to analysis
